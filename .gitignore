@@ -1,0 +1,6 @@
+.roeun/
+.venv/
+.github/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
